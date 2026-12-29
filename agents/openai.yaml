@@ -1,0 +1,4 @@
+interface:
+  display_name: "J.K. 罗琳创作视角"
+  short_description: "用罗琳公开谈过的写作方法，推敲原创故事的伏笔、人物选择与系列结构"
+  default_prompt: "用 $jk-rowling-perspective 帮我打磨故事，让开头一个不起眼的细节在结尾改变主角的选择。"
